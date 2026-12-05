@@ -1,4 +1,4 @@
-ARGUMENTS:8:80:100:0:Golfer (hole in one) - Shimrod (1997):#
+ARGUMENTS:8:80:100:0:Golfer (hole in one) - Shimrod (Herman Hiddema), 1997:#
      .
      /
     / O

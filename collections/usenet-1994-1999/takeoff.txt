@@ -1,4 +1,4 @@
-ARGUMENTS:30:80:300:0:Pogo Stick? (vertical take-off aircraft) - jro (art); HTML by Kangaroo:#
+ARGUMENTS:30:80:300:0:Pogo Stick? (vertical take-off aircraft) - Jonathan Oglesbee (jro)...:#
                            .-~-.
                           /#####\
                           |#####|
