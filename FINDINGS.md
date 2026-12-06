@@ -348,6 +348,32 @@ archive of alt.ascii-art.animation, the collections compared here, or a web sear
 set that `story.asc` belongs to is probably Andreas Freise's collection; this is an inference from the way
 its files refer to one another.
 
+## Posted to a chat as frames (`vk-junkyard/jorisbunnies.vt`)
+
+The bunnies come from Veronica Karlsson's pages of JavaScript animations (`jorisbunnies.html`), and vt100-slowcat converted
+that page. Where the page came from is in the archive of her "alt.ascii-art chat", a web chat she opened in June 1998 for the
+readers of alt.ascii-art. She kept pages of it on her site, and one of them is
+[cheese_sandwich](https://www.ludd.ltu.se/~vk/pics/ascii/chat/archive/1998/cheese_sandwich.html.gz).
+
+On 25 June 1998, at 00:59 by the chat's clock, "joris" wrote "Infamous rabbits." and posted the animation as text:
+
+> ANIMATION: rabbits1                  b'ger
+
+Then come 8 frames, one under the other. A line of dots closes each frame and ends with a letter, `a` to `h`. The last one
+ends with "einde", which is Dutch for "end". A chat that takes only text cannot play anything, so the reader turned the
+frames like a flip book. A minute later Veronica Karlsson asked: "and when do we get to see the javascript version on your
+web site?"
+
+- The 8 frames are the same, line for line, as the 8 frames of `jorisbunnies.vt` (compared without spaces at the end of the
+  lines and without the lines of dots).
+- Her web server dates `jorisbunnies.html` to 25 June 1998, 01:28 Swedish time (24 June, 23:28 UTC). That is less than
+  half an hour after the post, if the chat's clock was the server's local time too. That is an inference: the chat shows no
+  time zone. Who wrote the page, she or Joris, is not known.
+- Only the chat post has the signature `b'ger`. The JavaScript page and the `.vt` have none. The signature is Joris's.
+  That his surname is Bellenger is still a guess.
+
+So the oldest known date of the file is 25 June 1998. Joris may have made the frames earlier.
+
 ## KANGAROO's JavaScript pages: who made what
 
 *Applies to the files named in the table below. The pages themselves are not in this repository: the five animations
