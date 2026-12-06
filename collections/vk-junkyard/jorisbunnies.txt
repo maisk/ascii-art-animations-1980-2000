@@ -1,4 +1,4 @@
-ARGUMENTS:7:80:120:0:Joris' bunnies - Joris (Bellenger?):#
+ARGUMENTS:7:80:120:0:Joris' bunnies - Joris Bellenger:#
     \(,%%*%,_
   %%/*(      (\
  %% )\|       \) (\

@@ -370,7 +370,10 @@ web site?"
   half an hour after the post, if the chat's clock was the server's local time too. That is an inference: the chat shows no
   time zone. Who wrote the page, she or Joris, is not known.
 - Only the chat post has the signature `b'ger`. The JavaScript page and the `.vt` have none. The signature is Joris's.
-  That his surname is Bellenger is still a guess.
+  Two lists of signatures from those years give `b'ger` as Joris Bellenger. One is Veronica Karlsson's "Who's who in the
+  ascii art world". The other is Andreas Freise's "Who is Who in Ascii Art", which has the name in every version from
+  8 August 2000 ([Wayback](https://web.archive.org/web/20000816220354/http://www.stud.uni-hannover.de:80/~freise/ascii/uvw/who_is_who.txt))
+  to 30 June 2003. The two lists point to each other, so they are not two fully separate sources.
 
 So the oldest known date of the file is 25 June 1998. Joris may have made the frames earlier.
 
