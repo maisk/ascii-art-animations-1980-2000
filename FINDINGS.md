@@ -530,13 +530,17 @@ quoted its listing on 15 May 1994 ([asciiart.eu](https://www.asciiart.eu/archive
 reader asked where the files were: an `ls -l` of 45 files, with their byte sizes. Marget wrote that he had posted "all my
 vt animations a little over a month ago". 33 of the 45 names are files of the DECUS VMS SIG tape VMS93A, directory
 `[.AKE]` (March 1993; see `decus-1981-1993/`), but most of his sizes are 2 to 20% larger than the files of the tape. Only
-`glass.vt` and `turkey.vt` have the same size as the tape's copies.
+`glass.vt` and `turkey.vt` have the same size as the tape's copies. Nine of the other twelve are in the list of the FTP site
+quartz.rutgers.edu (`/pub/computer/vt100`) that Fred R. Ziegler posted to comp.os.vms on 3 Mar 1993
+([Google Groups](https://groups.google.com/g/comp.os.vms/c/FG2wA5HS0qU)), with glass, turkey, valentine and snowing: 13 names. Only `startrek2`, `vt100.halloween` and
+`vt100.tgiving` are in neither. So Marget's set looks like the DECUS directory and the Rutgers site together.
 
 **What this repository takes from them.** A name alone does not show that a file was this one: the same name was often
 given to other versions. So the column `date` does not change. Earlier dates known only by the name are in the
 column `name_dates` of `provenance.tsv` ("Possibly earlier, by name only" in [PROVENANCE.md](PROVENANCE.md)):
 `collection-1998/` `nifty.vt`, `juansplan.vt`, `jumble.vt`, `bambi.vt`, `monkey.vt`; `textfiles/` `tv.vt`, `valentine.vt`
-(also in Marget's listing, 3,698 bytes against 3,702), `trekvid.vt`. Patterson's "trekvid.vt" is given to
+(also in Marget's listing, 3,698 bytes against 3,702, and on quartz.rutgers.edu in March 1993), `trekvid.vt`. The list of
+quartz.rutgers.edu gives an earlier date also to `nice-1994/cowscene.vt` and `collection-1998/outerlimits.vt`. Patterson's "trekvid.vt" is given to
 `textfiles/trekvid.vt`, the file of that name; `textfiles/startrek.vt` has the same content.
 Five files have exactly the size of a file in Marget's listing, which is noted in their sources: `collection-1998/`
 `glass.vt`, `turkey.vt`, `nasa.vt`, `nice-1994/cowscene.vt`, and `textfiles/torturet.vt` (his `torture.vt`). All of them
@@ -546,14 +550,16 @@ already had an earlier date.
 
 | Name | Bytes | Listed by | Notes |
 |---|---:|---|---|
-| `fishy2.vt` | | Patterson | `collection-1998/` has `fishy.vt` and `fishy-fishy.vt`; which one, if either, is not known |
 | `winglass.vt` | | Patterson | |
 | `flyhigh.vt` | | Patterson | |
-| `thanksgiving.vt` | 13,173 | Marget | |
+| `thanksgiving.vt` | 13,173 | Marget | also on quartz.rutgers.edu, March 1993 |
 | `vt100.halloween` | 10,685 | Marget | |
 | `vt100.tgiving` | 13,176 | Marget | |
 | `startrek2` | 665 | Marget | |
-| `xmas` | 45,813 | Marget | `nice-1994/xmas--7535e3.vt` has 45,723 bytes: perhaps the same animation |
+| `xmas` | 45,813 | Marget | also on quartz.rutgers.edu, March 1993. `nice-1994/xmas--7535e3.vt` has 45,723 bytes: perhaps the same animation |
+
+Patterson's `fishy2.vt` is probably `collection-1998/shamus.vt`: Bob Allison's Scarecrow FTP listing has a "Fishy2" of
+211,945 bytes, the size of `shamus.vt` (and of his "Shamus", 17 Feb 1994).
 
 Some other names of Marget's listing are in the repository, but with another size: `startrek` (22,622 bytes; `textfiles/startrek.vt` has
 100,342), `outerlimit` (63,904; `collection-1998/outerlimits.vt` has 63,832), `twilight.zone` (116,386;
