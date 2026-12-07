@@ -223,6 +223,7 @@ show_info() {
             if (!found) { print "  (not in index.tsv)"; exit }
             b = cli != "" ? cli : (ix["baud"] != "" ? ix["baud"] : def)
             out("title", ix["title"]); out("creator", ix["creator"]); out("people", ix["people"]); out("posters", ix["posters"]); out("date", ix["date"])
+            out("name_dates", ix["name_dates"])                 # earlier dates known only by the name
             out("certainty", ix["certainty"])
             k = cloop == "inf" ? 1 : cloop != "" ? cloop : (ix["loop"] > 1 ? ix["loop"] : 1)
             out("plays", dur(ix["bytes"] * 10 / b * k) " at " b " baud" (cli != "" ? " (given)" : ix["baud"] != "" ? " (the file\x27s own speed)" : " (default)") \

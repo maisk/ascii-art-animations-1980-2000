@@ -512,3 +512,49 @@ U+FFFD. Saving them did not cause it.
 **What is not affected.** VT100 animations are almost always pure 7-bit ASCII plus escape sequences, so their pictures
 come through intact. Only PC ANSI art (code page 437), non-English text and signatures lose characters. To check a file:
 `grep -c $'\xef\xbf\xbd' file.vt`.
+
+## Two lists of April 1994: names without files
+
+*Earlier dates for some files, and titles that are not in this repository.*
+
+Two posts of April 1994 list the VT animations that two people had. Neither post carries the files themselves.
+
+**Jake Patterson, 20 Apr 1994** ("vt animations", to alt.ascii-art and alt.ascii-art.animation,
+[asciiart.eu](https://www.asciiart.eu/archives/usenet/message/m3711dae6fd)). It gives 22 names and no sizes: NIFTY.VT,
+juans.plan.vt, jumble.vt, prey.vt, arrow.vt, safesex.vt, snails.vt, spinweb.vt, bambi.vt, sship.vt, trek.vt, trekvid.vt,
+beer.vt, tv.vt, twilight.zone, valentine.vt, fishy2.vt, winglass.vt, MONKEY, dogs.vt, globe.vt, flyhigh.vt. He offered to
+post them, and three readers asked him to. Two days later he posted `bambi.vt` (see `collection-1998/bambi.vt`).
+
+**Chris Marget, 21 Apr 1994** ("VT animations!", alt.ascii-art). The post itself is not in the archive. Colin Douthwaite
+quoted its listing on 15 May 1994 ([asciiart.eu](https://www.asciiart.eu/archives/usenet/message/mce8f52f088)), when a
+reader asked where the files were: an `ls -l` of 45 files, with their byte sizes. Marget wrote that he had posted "all my
+vt animations a little over a month ago". 33 of the 45 names are files of the DECUS VMS SIG tape VMS93A, directory
+`[.AKE]` (March 1993; see `decus-1981-1993/`), but most of his sizes are 2 to 20% larger than the files of the tape. Only
+`glass.vt` and `turkey.vt` have the same size as the tape's copies.
+
+**What this repository takes from them.** A name alone does not show that a file was this one: the same name was often
+given to other versions. So the column `date` does not change. Earlier dates known only by the name are in the
+column `name_dates` of `provenance.tsv` ("Possibly earlier, by name only" in [PROVENANCE.md](PROVENANCE.md)):
+`collection-1998/` `nifty.vt`, `juansplan.vt`, `jumble.vt`, `bambi.vt`, `monkey.vt`; `textfiles/` `tv.vt`, `valentine.vt`
+(also in Marget's listing, 3,698 bytes against 3,702), `trekvid.vt`. Patterson's "trekvid.vt" is given to
+`textfiles/trekvid.vt`, the file of that name; `textfiles/startrek.vt` has the same content.
+Five files have exactly the size of a file in Marget's listing, which is noted in their sources: `collection-1998/`
+`glass.vt`, `turkey.vt`, `nasa.vt`, `nice-1994/cowscene.vt`, and `textfiles/torturet.vt` (his `torture.vt`). All of them
+already had an earlier date.
+
+**Titles that are not in this repository:**
+
+| Name | Bytes | Listed by | Notes |
+|---|---:|---|---|
+| `fishy2.vt` | | Patterson | `collection-1998/` has `fishy.vt` and `fishy-fishy.vt`; which one, if either, is not known |
+| `winglass.vt` | | Patterson | |
+| `flyhigh.vt` | | Patterson | |
+| `thanksgiving.vt` | 13,173 | Marget | |
+| `vt100.halloween` | 10,685 | Marget | |
+| `vt100.tgiving` | 13,176 | Marget | |
+| `startrek2` | 665 | Marget | |
+| `xmas` | 45,813 | Marget | `nice-1994/xmas--7535e3.vt` has 45,723 bytes: perhaps the same animation |
+
+Some other names of Marget's listing are in the repository, but with another size: `startrek` (22,622 bytes; `textfiles/startrek.vt` has
+100,342), `outerlimit` (63,904; `collection-1998/outerlimits.vt` has 63,832), `twilight.zone` (116,386;
+`decus-1981-1993/twilight_zone.vt` has 116,388).
